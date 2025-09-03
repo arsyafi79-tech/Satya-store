@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renz Clothing Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Renz Clothing Store" class="logo">
+            <h1>Renz Clothing Store</h1>
+        </div>
+        <nav class="nav-links">
+            <input type="text" placeholder="Cari produk..." class="search-bar">
+            <button class="cart-btn">🛒 Keranjang</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Promo Spesial Hari Ini!</h2>
+        <p>Dapatkan produk terbaik dengan harga terjangkau</p>
+        <button onclick="scrollToProducts()">Belanja Sekarang</button>
+    </section>
+
+    <!-- Produk -->
+    <main id="products">
+        <h2>Kategori Produk</h2>
+        <div class="filters">
+            <button onclick="filterProducts('all')">Semua</button>
+            <button onclick="filterProducts('baju')">Baju</button>
+            <button onclick="filterProducts('celana')">Celana</button>
+            <button onclick="filterProducts('sepatu')">Sepatu</button>
+        </div>
+        <div class="product-list">
+            <div class="product" data-category="baju">
+                <img src="images/shirt1.jpg" alt="Baju Kaos">
+                <h3>Dreambirds Artwear</h3>
+                <p>Rp 150.000</p>
+                <button onclick="addToCart('Dreambirds Artwear', 150000)">Beli</button>
+            </div>
+            <div class="product" data-category="baju">
+                <img src="images/shirt2.jpg" alt="Baju Kaos">
+                <h3>Erigo</h3>
+                <p>Rp 165.000</p>
+                <button onclick="addToCart('Erigo', 165000)">Beli</button>
+            </div>
+            <div class="product" data-category="celana">
+                <img src="images/jeans1.jpg" alt="Celana Jeans">
+                <h3>Levi's Jeans</h3>
+                <p>Rp 500.000</p>
+                <button onclick="addToCart('Levi\'s Jeans', 500000)">Beli</button>
+            </div>
+            <div class="product" data-category="celana">
+                <img src="images/pants1.jpg" alt="Celana Panjang">
+                <h3>Uniqlo Pants</h3>
+                <p>Rp 500.000</p>
+                <button onclick="addToCart('Uniqlo Pants', 500000)">Beli</button>
+            </div>
+            <div class="product" data-category="sepatu">
+                <img src="images/shoes1.jpg" alt="Sepatu Adidas">
+                <h3>Adidas Sneakers</h3>
+                <p>Rp 500.000</p>
+                <button onclick="addToCart('Adidas Sneakers', 500000)">Beli</button>
+            </div>
+            <div class="product" data-category="sepatu">
+                <img src="images/shoes2.jpg" alt="Sepatu Nike">
+                <h3>Nike Air Force 1</h3>
+                <p>Rp 2.000.000</p>
+                <button onclick="addToCart('Nike Air Force 1', 2000000)">Beli</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Renz Clothing Store | Pembayaran via 
+            <img src="images/dana.png" alt="Dana" class="pay-logo">
+            <img src="images/ovo.png" alt="OVO" class="pay-logo">
+            <img src="images/gojek.png" alt="Gojek" class="pay-logo">
+        </p>
+    </footer>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+        <button>🏠 Beranda</button>
+        <button>👤 Profil</button>
+        <button>💬 Chat</button>
+        <button>ℹ️ Informasi</button>
+    </div>
+</body>
+</html>
